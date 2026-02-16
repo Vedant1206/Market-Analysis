@@ -1,12 +1,14 @@
 ## Table of Contents
 1. [System Overview](#1-system-overview)
-2. [Complete Data Flow](#2-complete-data-flow)
-3. [Script-by-Script Guide](#3-script-by-script-guide)
+2. [Complete Data Flow](#2-Technical-Indicators)
+3. [Script-by-Script Guide](#3-AWS-Architecture)
+
 
 
 ## 1. System Overview
 
 The project has four distinct phases:
+- ![lucid](https://lucid.app/lucidchart/1ba4311f-fd12-43e9-b0f0-c60906e5d9dc/edit?viewport_loc=-2002%2C27%2C1790%2C1361%2C0_0&invitationId=inv_d9fd98f4-d70c-4d2f-94af-185d5c0fe902)
 
 ```
 ┌────────────────────────────────┐
@@ -49,3 +51,19 @@ The project has four distinct phases:
 
 ---
 
+## 2. Technical Indicators
+
+
+| Indicator | What It Measures | Good for BUY when... |
+|-----------|-----------------|---------------------|
+| MA₂₀ | Short-term trend | Price above MA₂₀ |
+| MA₂₀₀ | Long-term trend | Price above MA₂₀₀ |
+| RSI | Momentum (0-100) | RSI < 30 (oversold) |
+| Volatility | Price swings | Low volatility |
+| Volume Trend | Trading activity | High volume on up days |
+| ROC (10d) | Recent momentum | Positive ROC |
+| MACD | Trend strength | MACD > 0 |
+| MACD Signal | Trend confirmation | MACD > Signal line |
+
+
+## 3. AWS Architecture
